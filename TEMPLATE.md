@@ -125,6 +125,21 @@ animation, MUI icons only) — these are "hard constraints," not style suggestio
 `.env`/Heroku config vars), Redis/caching, S3 storage considerations (signed URLs
 expire after 1 hour — don't have the frontend cache them).*
 
+*If this adds a new media field (avatar, cover image, attachment, etc.): staging and
+prod each have their **own S3 bucket and IAM user** (per `yateemac-api/README.md`'s
+architecture diagram) — config vars (`AWS_STORAGE_BUCKET_NAME`,
+`AWS_S3_REGION_NAME`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`) get set
+**per environment**, not once. New Heroku config vars of any kind (new
+`SENDGRID_*_TEMPLATE_ID`, a new Stripe key, etc.) need setting on both the staging
+and prod Heroku apps independently — note that explicitly here so it isn't
+discovered missing mid-deploy.*
+
+*If this adds or changes a Celery task: confirm whether it needs `celery beat`
+(scheduled) or just the worker (`celery -A config worker`) — per the release
+checklist, beat isn't running by default and existing scheduled tasks
+(`release_expired_item_reservations`) already depend on someone remembering to
+check it post-deploy. State which dyno(s) this needs running.*
+
 ## 11. Migration & rollout (backend)
 
 *Is this additive (safe to deploy without data loss) or does it need a backfill /
@@ -141,6 +156,13 @@ this, and get removed from that doc once shipped everywhere.*
 **Frontend:** no test suite exists yet (`yateemac/CLAUDE.md`) — `pnpm lint` and a
 clean `pnpm build`/`tsc` are the bar; note specific manual QA steps here since
 there's no automated coverage to lean on.
+
+**Dev/prod database parity:** local `pytest` runs against **SQLite**
+(`config.settings.dev`); staging and prod run **PostgreSQL**. If this feature uses
+anything Postgres-specific — `JSONField` lookups/indexing, full-text search, certain
+constraint types — say so here explicitly, since a green local test run won't catch
+a Postgres-only failure. Either test against a local Postgres instance for this
+feature specifically, or flag it for extra attention during the staging QA pass.
 
 ## 13. Alternatives considered
 
