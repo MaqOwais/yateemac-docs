@@ -18,6 +18,14 @@ Once a frame's design is final, it gets summarized into `yateemac`'s own
 `docs/` and `yateemac-api`'s `docs/` for execution, per the workflow in this
 repo's root README.
 
+This 4-section shape was the starting structure for the initial audit pass: light
+enough to write 24 of them quickly while surveying the gap. The repo root's
+[`TEMPLATE.md`](../TEMPLATE.md) is the fuller shape (data model, API contract,
+permissions, i18n, testing, migration/rollout, git workflow, definition-of-done) a
+frame should grow into once it moves from "audited" to "ready to implement" —
+mature each frame's docs toward that template as it gets picked up for execution,
+rather than implementing straight off the lighter 4-section version.
+
 ## Cross-cutting findings from the audit (apply to multiple frames)
 
 These showed up repeatedly across frames and are called out once here rather than

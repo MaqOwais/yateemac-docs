@@ -18,6 +18,17 @@ once a design here is settled.
 3. The full discussion stays here as the historical record of *why*, even after the
    summary ships.
 
+## Template
+
+[`TEMPLATE.md`](TEMPLATE.md) is the standard shape for taking a feature/frame from
+idea through to shippable code in **both** repos — grounded in each repo's actual
+`CLAUDE.md`, `README.md`, `code-review-process.md`, and `release-checklist.md`
+conventions (git flow branching, i18n completeness, schema regen, design-doc rules,
+admin help sync, etc.), not invented process. Copy it when starting a new
+feature/frame doc, or use it as a checklist to mature an existing one (e.g. the
+`frontend/` frame docs predate this template and can be brought up to its shape
+incrementally).
+
 ## Current contents
 
 - `campaigns/` — Donorbox-style campaign fundraising feature (backend, admin
