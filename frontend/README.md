@@ -52,39 +52,44 @@ re-explained in every doc:
 
 ## Index
 
+Each frame is a folder: `README.md` is the short summary, the same-named `.md`
+file alongside it is the full design doc. Future iterations on a frame (extra
+research, alternative explorations, etc.) add more files into that same folder
+rather than growing the single file.
+
 ### Foundation
-- [F0 — What changes](Foundation/F0-what-changes.md)
-- [F1 — Profile color themes](Foundation/F1-profile-color-themes.md)
-- [F2 — Privacy in the UI](Foundation/F2-privacy-in-the-ui.md)
+- [F0 — What changes](Foundation/F0-what-changes/)
+- [F1 — Profile color themes](Foundation/F1-profile-color-themes/)
+- [F2 — Privacy in the UI](Foundation/F2-privacy-in-the-ui/)
 
 ### Public
-- [F3 — Home](Public/F3-home.md)
-- [F4 — Orphans list](Public/F4-orphans-list.md)
-- [F5 — Orphan detail ★](Public/F5-orphan-detail.md)
-- [F6 — Charities list & detail](Public/F6-charities.md)
-- [F7 — Campaigns](Public/F7-campaigns.md)
-- [F8 — How it works](Public/F8-how-it-works.md)
-- [F9 — Transparency](Public/F9-transparency.md)
-- [F10 — Safeguarding policy](Public/F10-safeguarding-policy.md)
+- [F3 — Home](Public/F3-home/)
+- [F4 — Orphans list](Public/F4-orphans-list/)
+- [F5 — Orphan detail ★](Public/F5-orphan-detail/)
+- [F6 — Charities list & detail](Public/F6-charities/)
+- [F7 — Campaigns](Public/F7-campaigns/)
+- [F8 — How it works](Public/F8-how-it-works/)
+- [F9 — Transparency](Public/F9-transparency/)
+- [F10 — Safeguarding policy](Public/F10-safeguarding-policy/)
 
 ### Cart & checkout
-- [F11 — Cart (mixed mode) ★](Cart-and-Checkout/F11-cart-mixed-mode.md)
-- [F12 — Checkout](Cart-and-Checkout/F12-checkout.md)
-- [F13 — Success page](Cart-and-Checkout/F13-success-page.md)
+- [F11 — Cart (mixed mode) ★](Cart-and-Checkout/F11-cart-mixed-mode/)
+- [F12 — Checkout](Cart-and-Checkout/F12-checkout/)
+- [F13 — Success page](Cart-and-Checkout/F13-success-page/)
 
 ### Donor account
-- [F14 — Dashboard](Donor-Account/F14-dashboard.md)
-- [F15 — My orphans](Donor-Account/F15-my-orphans.md)
-- [F16 — My donations](Donor-Account/F16-my-donations.md)
-- [F17 — Recurring plan ★](Donor-Account/F17-recurring-plan.md)
-- [F18 — Updates inbox ★](Donor-Account/F18-updates-inbox.md)
-- [F19 — Tax receipts](Donor-Account/F19-tax-receipts.md)
-- [F20 — Notification prefs](Donor-Account/F20-notification-prefs.md)
+- [F14 — Dashboard](Donor-Account/F14-dashboard/)
+- [F15 — My orphans](Donor-Account/F15-my-orphans/)
+- [F16 — My donations](Donor-Account/F16-my-donations/)
+- [F17 — Recurring plan ★](Donor-Account/F17-recurring-plan/)
+- [F18 — Updates inbox ★](Donor-Account/F18-updates-inbox/)
+- [F19 — Tax receipts](Donor-Account/F19-tax-receipts/)
+- [F20 — Notification prefs](Donor-Account/F20-notification-prefs/)
 
 ### Auth & mobile
-- [F21 — Login & signup](Auth-and-Mobile/F21-login-signup.md)
-- [F22 — Mobile views](Auth-and-Mobile/F22-mobile-views.md)
-- [F23 — Disbursal email](Auth-and-Mobile/F23-disbursal-email.md)
+- [F21 — Login & signup](Auth-and-Mobile/F21-login-signup/)
+- [F22 — Mobile views](Auth-and-Mobile/F22-mobile-views/)
+- [F23 — Disbursal email](Auth-and-Mobile/F23-disbursal-email/)
 
 ★ = highest-leverage frames per the mockup deck's own annotations (orphan detail,
 mixed cart, recurring plan, updates inbox) — prioritize these if sequencing work.
