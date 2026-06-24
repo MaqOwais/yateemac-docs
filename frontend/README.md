@@ -1,8 +1,8 @@
 # Frontend — Donor Site Rebuild
 
-**Status:** In progress · **Source:** `yateemac_frontend_mockups.html` (Donorbox-inspired
-donor-site mockup deck, 24 frames, F0–F23) · **Companion repos:** `yateemac`
-(Next.js donor site), `yateemac-api` (Django backend)
+**Status:** In progress · **Source:** [`yateemac_frontend_mockups.html`](../yateemac_frontend_mockups.html)
+(Donorbox-inspired donor-site mockup deck, 24 frames, F0–F23) · **Companion repos:**
+`yateemac` (Next.js donor site), `yateemac-api` (Django backend)
 
 This folder holds one design doc per mockup frame. Each doc follows the same shape:
 
